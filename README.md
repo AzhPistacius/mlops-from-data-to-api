@@ -13,4 +13,4 @@ uv run --no-sync jupyter lab
 
 ## Данные из S3
 
-Для хранилища в env нужно задать `S3_ENDPOINT_URL=https://storage.yandexcloud.net` `AWS_DEFAULT_REGION=ru-central1`
+Для хранилища `.env` нужно заполинть по образцу `.env.example`.
