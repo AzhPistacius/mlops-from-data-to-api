@@ -5,6 +5,7 @@ description = ""
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "boto3",
+    "catboost",
     "fastapi",
     "numpy",
     "pandas",
@@ -26,6 +27,8 @@ dev = [
 notebook = [
     "ipykernel",
     "jupyterlab",
+    "pyprojroot",
+    "python-dotenv",
 ]
 
 [build-system]
