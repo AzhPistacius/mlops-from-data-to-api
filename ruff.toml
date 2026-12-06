@@ -1,0 +1,41 @@
+line-length = 100
+target-version = "py312"
+extend-exclude = [
+    ".git",
+    "__pycache__",
+    "build",
+    "dist",
+    ".venv",
+    "venv",
+    "env",
+    "tests",
+    "examples",
+    "notebooks",
+]
+
+[lint]
+extend-select = [
+    "C901", "I", "PERF401",
+    "FA", "F404", "PYI", "UP006", "UP007", "UP010", "UP035", "UP037", "UP043",
+    "ANN2", "ISC", "PERF", "PGH", "PT", "RUF10", "TRY", "UP", "YTT", "D",
+]
+ignore = [
+    "PYI011",
+    "W191", "E111", "E114", "E117", "D206", "D300",
+    "Q000", "Q001", "Q002", "Q003", "COM812", "COM819",
+    "PERF203", "PT007", "PT011", "PT012", "TRY003", "TRY301", "UP015",
+    "ANN202", "ANN204", "TRY400", "E402", "C901", "D100", "D104", "D107",
+]
+
+[lint.isort]
+combine-as-imports = true
+force-single-line = false
+known-first-party = ["mlops_from_data_to_api"]
+
+[lint.pydocstyle]
+convention = "google"
+
+[format]
+docstring-code-format = true
+quote-style = "double"
+skip-magic-trailing-comma = false
