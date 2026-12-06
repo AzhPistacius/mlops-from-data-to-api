@@ -1,5 +1,6 @@
 **
 !Dockerfile.train
+!Dockerfile.api
 !pyproject.toml
 !uv.lock
 !src/

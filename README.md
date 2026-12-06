@@ -20,3 +20,30 @@ uv run --no-sync jupyter lab
 ```sh
 docker compose run --build --rm train
 ```
+
+## API прогноза
+
+```sh
+docker compose up --build
+```
+
+Схема API доступна в [ReDoc](http://127.0.0.1:8000/redoc).
+
+Пример тела запроса `POST /predict`
+
+```json
+{
+  "latitude": 51.5111,
+  "longitude": -0.19825,
+  "accommodates": 2,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "minimum_nights": 4,
+  "neighbourhood_cleansed": "Kensington and Chelsea",
+  "property_type": "Entire rental unit",
+  "room_type": "Entire home/apt"
+}
+```
+
+Поле `prediction` в ответе содержит прогноз стоимости аренды.

@@ -7,5 +7,17 @@ services:
     volumes:
       - model:/app/artifacts
 
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    depends_on:
+      train:
+        condition: service_completed_successfully
+    volumes:
+      - model:/app/artifacts:ro
+    ports:
+      - "127.0.0.1:8000:8000"
+
 volumes:
   model:
