@@ -19,6 +19,7 @@ dev = [
     "httpx",
     "mypy",
     "pandas-stubs",
+    "pre-commit>=4.4",
     "pytest",
     "ruff",
 ]
