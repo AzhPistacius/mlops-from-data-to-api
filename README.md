@@ -13,4 +13,10 @@ uv run --no-sync jupyter lab
 
 ## Данные из S3
 
-Для хранилища `.env` нужно заполинть по образцу `.env.example`.
+Создайте `.env` по образцу `.env.example` и укажите ключи доступа к S3.
+
+## Пакетное обучение в Docker
+
+```sh
+docker compose run --build --rm train
+```
