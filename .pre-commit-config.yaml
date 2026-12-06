@@ -1,0 +1,20 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: Ruff lint
+        language: unsupported
+        entry: uv run --locked ruff check .
+        pass_filenames: false
+
+      - id: ruff-format
+        name: Ruff format
+        language: unsupported
+        entry: uv run --locked ruff format --check .
+        pass_filenames: false
+
+      - id: mypy
+        name: mypy
+        language: unsupported
+        entry: uv run --locked mypy .
+        pass_filenames: false

@@ -1,0 +1,33 @@
+[project]
+name = "mlops-from-data-to-api"
+version = "0.1.0"
+description = ""
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "boto3",
+    "fastapi",
+    "numpy",
+    "pandas",
+    "pydantic",
+    "scikit-learn",
+    "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "boto3-stubs[s3]",
+    "httpx",
+    "mypy",
+    "pandas-stubs",
+    "pre-commit>=4.4",
+    "pytest",
+    "ruff",
+]
+notebook = [
+    "ipykernel",
+    "jupyterlab",
+]
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
