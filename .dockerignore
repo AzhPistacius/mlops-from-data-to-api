@@ -1,0 +1,7 @@
+**
+!Dockerfile.train
+!pyproject.toml
+!uv.lock
+!src/
+!src/mlops_from_data_to_api/
+!src/mlops_from_data_to_api/*.py
