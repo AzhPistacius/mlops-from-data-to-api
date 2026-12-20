@@ -26,4 +26,4 @@ jobs:
         run: uv run --no-sync ruff format --check .
 
       - name: Проверить типы
-        run: uv run --no-sync mypy .
+        run: uv run --no-sync ty check

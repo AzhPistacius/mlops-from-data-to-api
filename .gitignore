@@ -81,9 +81,6 @@ conda-meta/
 .spyproject
 .ropeproject
 /site
-.mypy_cache/
-.dmypy.json
-dmypy.json
 .pyre/
 .pytype/
 cython_debug/
@@ -102,3 +99,4 @@ __marimo__/
 !.env.example
 secretkeys.py
 model.pkl
+/.mlflow/

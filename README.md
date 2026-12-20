@@ -4,7 +4,7 @@
 
 ## Структура и запуск
 
-`src/mlops_from_data_to_api/` это основной пакет проекта, а в `.github/workflows/` основные линтинг проверки Ruff и mypy.
+Основной пакет проекта находится в `src/mlops_from_data_to_api/`. GitHub Actions запускает Ruff и ty.
 
 ```sh
 uv sync --locked --group notebook

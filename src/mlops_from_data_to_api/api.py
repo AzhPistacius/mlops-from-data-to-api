@@ -3,6 +3,7 @@ import pickle
 from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
 from pathlib import Path
+from typing import cast
 
 import pandas as pd
 from fastapi import FastAPI, Request
@@ -62,6 +63,6 @@ app = FastAPI(title="Оценка стоимости аренды в Лондо�
 @app.post("/predict")
 def predict(listing: Listing, request: Request) -> Prediction:
     """Вернуть прогноз по характеристикам одного объявления."""
-    model: Pipeline = request.app.state.model
+    model = cast(Pipeline, request.app.state.model)
     features = pd.DataFrame([listing.model_dump()], columns=FEATURES)
     return Prediction(prediction=float(model.predict(features)[0]))

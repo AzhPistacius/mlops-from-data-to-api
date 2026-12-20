@@ -1,0 +1,12 @@
+[environment]
+python-version = "3.12"
+
+[src]
+exclude = ["examples", "tests", "notebooks"]
+
+[analysis]
+strict-equality-semantics = true
+strict-generic-narrowing = true
+
+[rules]
+all = "error"
