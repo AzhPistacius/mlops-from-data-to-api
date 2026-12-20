@@ -15,7 +15,12 @@ dependencies = [
 ]
 
 [dependency-groups]
+dashboard = [
+    "plotly",
+    "streamlit",
+]
 dev = [
+    { include-group = "dashboard" },
     "boto3-stubs[s3]",
     "httpx2",
     "pandas-stubs",
