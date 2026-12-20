@@ -4,12 +4,14 @@
 
 ## Структура и запуск
 
-Основной пакет проекта находится в `src/mlops_from_data_to_api/`. GitHub Actions запускает Ruff и ty.
+Основной пакет проекта находится в `src/mlops_from_data_to_api/`. GitHub Actions запускает Ruff, ty и pytest.
 
 ```sh
 uv sync --locked --group notebook
 uv run --no-sync jupyter lab
 ```
+
+Локальный запуск тестов — `uv run --locked pytest`.
 
 ## Данные из S3
 
@@ -47,3 +49,11 @@ docker compose up --build
 ```
 
 Поле `prediction` в ответе содержит прогноз стоимости аренды.
+
+## Анализ прогнозов в Streamlit
+
+```sh
+uv run --locked --group dashboard streamlit run app.py
+```
+
+Загрузите CSV со столбцом `prediction` или два файла для сравнения базовой и новой выборок. Без файлов приложение показывает демонстрационные данные.
