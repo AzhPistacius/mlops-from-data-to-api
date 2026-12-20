@@ -99,3 +99,4 @@ __marimo__/
 !.env.example
 secretkeys.py
 model.pkl
+/.mlflow/
