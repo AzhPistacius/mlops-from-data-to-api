@@ -27,6 +27,7 @@ dev = [
 notebook = [
     "ipykernel",
     "jupyterlab",
+    "mlflow",
     "pyprojroot",
     "python-dotenv",
 ]
